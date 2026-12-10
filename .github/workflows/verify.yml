@@ -50,8 +50,8 @@ jobs:
             framework: net10.0
           - umbraco-version: 18.*
             framework: net10.0
-          # Umbraco 19 runs on .NET 11 only. The prerelease wildcard picks up release candidates until 19.0.0 ships.
-          - umbraco-version: 19.*-*
+          # Umbraco 19 runs on .NET 11 only.
+          - umbraco-version: 19.*
             framework: net11.0
     steps:
       - name: Check out repository
@@ -84,8 +84,8 @@ jobs:
           - umbraco-version: 18.1.1
             ai-version: 18.3.0
             framework: net10.0
-          - umbraco-version: 19.*-*
-            ai-version: 19.*-*
+          - umbraco-version: 19.*
+            ai-version: 19.*
             framework: net11.0
     steps:
       - name: Check out repository
@@ -259,8 +259,7 @@ jobs:
       - name: Restore every package in an Umbraco 19 consumer on .NET 11
         env:
           PACKAGE_VERSION: ${{ inputs.package-version }}
-          # Move to 19.0.0 once Umbraco 19 is released.
-          UMBRACO_19_VERSION: 19.0.0-rc2
+          UMBRACO_19_VERSION: 19.0.0
         run: |
           consumer="$RUNNER_TEMP/package-consumer-19/PackageConsumer.csproj"
           dotnet new classlib --name PackageConsumer --output "$RUNNER_TEMP/package-consumer-19" --framework net11.0
