@@ -1,4 +1,4 @@
-import { docsTheme } from "@thebuilder/umbraco-docs";
+import { docsTheme, packageSoftware } from "@thebuilder/umbraco-docs";
 import { pageflock } from "@thebuilder/umbraco-docs/analytics";
 import { defineConfig } from "blume";
 import { vercel } from "blume/analytics";
@@ -28,6 +28,8 @@ export default defineConfig({
   },
   seo: {
     og: { enabled: false },
+    // Tells search engines and AI agents what the package is, what it needs and where to get it.
+    software: packageSoftware(aiImageDisclosurePackage),
   },
   analytics: [vercel(), pageflock("ai-image-disclosure-thebuilder-dk")],
   // The docs family's shared accent and fonts, so every package site looks alike.
