@@ -44,9 +44,6 @@ internal sealed class AiImageDisclosureMediaSavingHandler(
             media.Key);
     }
 
-    internal static bool ShouldInspect(IMedia media) =>
-        IsDisclosureImage(media) && media.IsPropertyDirty(Constants.SourcePropertyAlias);
-
     private static bool IsDisclosureImage(IMedia media) =>
         media.ContentType.Alias.Equals(Constants.DefaultImageMediaTypeAlias, StringComparison.OrdinalIgnoreCase)
         && media.HasProperty(Constants.AiDisclosurePropertyAlias)
