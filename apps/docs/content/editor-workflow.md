@@ -2,7 +2,7 @@
 title: Editor workflow
 description: Review, override, and resume automatic AI image disclosure in Umbraco.
 seo:
-  image: /og/editor-workflow.png
+  image: /og/v2/editor-workflow.png
 ---
 
 ## Read the evidence

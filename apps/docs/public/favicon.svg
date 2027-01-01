@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- logo-mark.svg redrawn for 16px: no glow, less margin, bolder lines and no sun in the picture. -->
+  <mask id="cut"><rect width="64" height="64" fill="#fff"/><circle cx="45" cy="44" r="21" fill="#000"/></mask>
+  <rect x="2" y="4" width="54" height="48" rx="11" fill="#5468e8" mask="url(#cut)"/>
+  <path d="M12 36L24 19L32 27" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" mask="url(#cut)"/>
+  <circle cx="45" cy="44" r="17" fill="#d452a8"/>
+  <path d="M45 32Q47.5 41.5 57 44Q47.5 46.5 45 56Q42.5 46.5 33 44Q42.5 41.5 45 32Z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+</svg>

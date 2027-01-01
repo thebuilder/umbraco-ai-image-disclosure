@@ -2,7 +2,7 @@
 title: Classification
 description: See how valid C2PA evidence maps to generated, modified, or unknown.
 seo:
-  image: /og/classification.png
+  image: /og/v2/classification.png
 ---
 
 The package uses C2PA claims only when the manifest validation state is `Valid` or `Trusted`. The detector follows the active manifest and parent ingredients.
