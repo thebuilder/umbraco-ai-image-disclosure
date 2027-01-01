@@ -2,7 +2,7 @@
 title: Delivery API
 description: Request and render AI disclosure properties through Umbraco's media Delivery API.
 seo:
-  image: /og/delivery-api.png
+  image: /og/v2/delivery-api.png
 ---
 
 Umbraco's Media Delivery API is disabled by default, even when the Content Delivery API is enabled. Enable both the parent API and its media section in `appsettings.json`:

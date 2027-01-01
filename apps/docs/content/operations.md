@@ -2,7 +2,7 @@
 title: Operations
 description: Review detection limits, supported platforms, and safe failure behavior.
 seo:
-  image: /og/operations.png
+  image: /og/v2/operations.png
 ---
 
 ## Detection limits
